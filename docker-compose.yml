@@ -1,0 +1,15 @@
+services:
+  excel-importer:
+    build: .
+    container_name: excel-importer
+    working_dir: /app
+    ports:
+      - "8000:8000"
+    environment:
+      - PROJECT_PREFIX=/pallas-ai
+      - SILICONFLOW_API_KEY=
+      - SILICONFLOW_BASE_URL=https://api.siliconflow.cn/v1
+      - MODEL_NAME=deepseek-ai/DeepSeek-V4-Flash
+      - JAVA_ADMIN_BASE=http://192.168.1.94:28080
+      - SYSTEM_TYPE=220test
+    restart: unless-stopped

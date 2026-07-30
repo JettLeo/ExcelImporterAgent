@@ -1,0 +1,15 @@
+# VS Code
+.vscode/
+*.code-workspace
+test/
+uploads/
+venv/
+.env
+debug/
+debug_*.json
+debug_*.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
